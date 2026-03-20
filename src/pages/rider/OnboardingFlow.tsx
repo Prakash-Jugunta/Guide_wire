@@ -15,12 +15,12 @@ const PERSONA_SUMMARY: Record<PersonaType, { earnings: string; risks: string; su
   },
   quick_commerce: {
     earnings: 'Avg ₹780–₹960/day',
-    risks: 'Dark store closure, flooding',
+    risks: 'Dark store closure, flooding, traffic',
     suggested: 'Premium',
   },
   ecommerce_lastmile: {
     earnings: 'Avg ₹1,000–₹1,400/day',
-    risks: 'Hub inaccessibility, heat',
+    risks: 'Hub inaccessibility, heat, traffic',
     suggested: 'Standard',
   },
 }
