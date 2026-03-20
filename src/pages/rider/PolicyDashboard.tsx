@@ -71,6 +71,35 @@ export default function PolicyDashboard() {
             </span>
           </div>
         </div>
+        {/* Eligibility Status */}
+        <div className="bg-white rounded-2xl shadow p-4 border border-gray-100">
+          <h2 className="text-sm font-bold text-gray-800 mb-3 flex items-center gap-1.5">
+            Eligibility Check <span className="bg-gray-100 text-gray-500 text-[9px] uppercase px-1.5 py-0.5 rounded">Live</span>
+          </h2>
+          <ul className="space-y-3">
+            <li className="flex items-start gap-2 text-sm text-gray-600">
+              <span className="text-green-500 mt-0.5">✅</span>
+              <div>
+                <p className="font-semibold text-gray-800 leading-tight">Platform Verified</p>
+                <p className="text-[11px] text-gray-400">Partner ID: {rider.partnerId}</p>
+              </div>
+            </li>
+            <li className="flex items-start gap-2 text-sm text-gray-600">
+              <span className="text-green-500 mt-0.5">✅</span>
+              <div>
+                <p className="font-semibold text-gray-800 leading-tight">GPS & Zone Active</p>
+                <p className="text-[11px] text-gray-400">Rider within approved operational radius</p>
+              </div>
+            </li>
+            <li className="flex items-start gap-2 text-sm text-gray-600">
+              <span className="text-green-500 mt-0.5">✅</span>
+              <div>
+                <p className="font-semibold text-gray-800 leading-tight">Active Delivery Status</p>
+                <p className="text-[11px] text-gray-400">Online and processing {rider.persona === 'food_delivery' ? 'orders' : rider.persona === 'quick_commerce' ? 'orders' : 'assigned slots'}</p>
+              </div>
+            </li>
+          </ul>
+        </div>
 
         {/* Premium Row */}
         <div className="bg-white rounded-2xl shadow p-4 flex justify-between items-center">

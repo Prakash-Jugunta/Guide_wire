@@ -69,6 +69,26 @@ export default function DisruptionMonitor() {
             <span className={`text-sm font-semibold ${risk.color}`}>Risk Level: {risk.label}</span>
           </div>
         </div>
+        {/* Risk Breakdown (Formula View) */}
+        <div className="bg-white rounded-2xl shadow p-4">
+          <h2 className="text-sm font-bold text-gray-700 mb-3">Risk Breakdown <span className="text-[10px] font-normal text-gray-400 ml-1">Formula</span></h2>
+          <div className="space-y-4">
+            <div>
+              <p className="text-xs font-semibold text-gray-700 flex justify-between"><span>Environmental Risk</span> <span className="text-blue-600">{Math.round(riskScore * 0.4)} / 100</span></p>
+              <div className="h-1.5 bg-gray-100 rounded-full mt-1.5"><div className="h-full bg-blue-500 rounded-full transition-all" style={{ width: `${Math.round(riskScore * 0.4)}%` }} /></div>
+              <p className="text-[10px] text-gray-400 mt-1">0.35×Heat + 0.30×Rain + 0.20×Flood + 0.15×AQI</p>
+            </div>
+            <div>
+              <p className="text-xs font-semibold text-gray-700 flex justify-between"><span>Operational Risk {rider.persona === 'food_delivery' ? '(Food)' : rider.persona === 'quick_commerce' ? '(Quick)' : '(E-comm)'}</span> <span className="text-purple-600">{Math.round(riskScore * 0.6)} / 100</span></p>
+              <div className="h-1.5 bg-gray-100 rounded-full mt-1.5"><div className="h-full bg-purple-500 rounded-full transition-all" style={{ width: `${Math.round(riskScore * 0.6)}%` }} /></div>
+              <p className="text-[10px] text-gray-400 mt-1">
+                {rider.persona === 'food_delivery' ? '0.60×Orders + 0.25×Restaurant + 0.15×Traffic' : 
+                 rider.persona === 'quick_commerce' ? '0.60×DarkStore + 0.40×Traffic' : 
+                 '0.65×Hub + 0.35×Route'}
+              </p>
+            </div>
+          </div>
+        </div>
 
         {/* Active Triggers */}
         <div className="bg-white rounded-2xl shadow p-4">

@@ -26,9 +26,9 @@ const HOW_IT_WORKS = [
 ]
 
 const PREMIUM_TABLE = [
-  { tier: 'Basic', food: '₹49/wk', quick: '₹59/wk', ecom: '₹45/wk' },
-  { tier: 'Standard', food: '₹89/wk', quick: '₹99/wk', ecom: '₹79/wk' },
-  { tier: 'Premium', food: '₹149/wk', quick: '₹169/wk', ecom: '₹129/wk' },
+  { tier: 'Basic', food: '₹35/wk', quick: '₹25/wk', ecom: '₹30/wk' },
+  { tier: 'Standard', food: '₹50/wk', quick: '₹35/wk', ecom: '₹42/wk' },
+  { tier: 'Premium', food: '₹65/wk', quick: '₹45/wk', ecom: '₹55/wk' },
 ]
 
 export default function LandingPage() {
